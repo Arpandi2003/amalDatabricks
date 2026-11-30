@@ -60,4 +60,3 @@ jobs:
           } elseif (Test-Path "AmalDatabricksDAB") {
             cd AmalDatabricksDAB
           }
-          databricks bundle deploy -t dev
